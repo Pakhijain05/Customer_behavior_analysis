@@ -298,9 +298,9 @@ Most importantly, the project helped me understand that **data analytics is not 
 
 Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
-🔗 LinkedIn: [Add your LinkedIn profile]
+🔗 LinkedIn: https://www.linkedin.com/in/pakhi-jain0507/
 
-🔗 GitHub: [Add your GitHub profile]
+🔗 GitHub: https://github.com/Pakhijain05
 
 ---
 
