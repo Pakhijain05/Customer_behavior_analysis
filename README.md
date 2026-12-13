@@ -80,7 +80,6 @@ The dataset contains customer shopping information where each row represents a c
 | **PostgreSQL** | Database storage and SQL analysis         |
 | **SQL**        | Business analysis                         |
 | **Power BI**   | Dashboard and visualization               |
-| **Gamma**      | Presentation deck                         |
 | **GitHub**     | Project documentation and version control |
 
 ---
@@ -156,7 +155,7 @@ The analyzed data was connected to Power BI to create an interactive **Customer 
 
 ## 📊 Dashboard Preview
 
-![Customer Behavior Dashboard](dashboard.png)
+![Customer Behavior Dashboard](dashboard.png
 
 The dashboard provides an interactive view of customer behavior and allows users to filter the analysis based on different customer and purchase attributes.
 
@@ -186,8 +185,6 @@ This project includes:
 * SQL queries for business analysis
 * PostgreSQL database analysis
 * Power BI dashboard
-* Project report
-* Presentation deck created using Gamma
 * GitHub project documentation
 
 ---
@@ -255,12 +252,6 @@ Customer-Shopping-Behavior-Analysis/
 │
 ├── PowerBI/
 │   └── customer_behavior_dashboard.pbix
-│
-├── Report/
-│   └── project_report.pdf
-│
-├── Presentation/
-│   └── project_presentation.pdf
 │
 ├── dashboard.png
 │
